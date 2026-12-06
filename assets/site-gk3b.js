@@ -1,0 +1,1 @@
+var e=`https://buy.stripe.com/9B63cwd9n95A7dlar2dfG08?prefilled_promo_code=LAUNCH`,t=`$9.99`,n=`/download/glasskey-1-0-k7f3q9.zip`;export{n,t as r,e as t};
