@@ -1,0 +1,1 @@
+var e=`$14.99`,t=`/download/glasskey-1-0-k7f3q9.zip`;export{e as n,t};
